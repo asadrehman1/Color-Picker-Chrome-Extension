@@ -11,4 +11,4 @@ A lightweight Chrome extension built with **HTML, CSS, and JavaScript** that all
 ## 🚀 Installation
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/color-picker-extension.git
+   git clone https://github.com/asadrehman1/Color-Picker-Chrome-Extension.git
