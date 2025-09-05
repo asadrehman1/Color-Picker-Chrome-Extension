@@ -12,3 +12,13 @@ A lightweight Chrome extension built with **HTML, CSS, and JavaScript** that all
 1. Clone this repository:
    ```bash
    git clone https://github.com/asadrehman1/Color-Picker-Chrome-Extension.git
+
+2. Open Chrome and go to:
+
+    chrome://extensions/
+    
+    Turn on Developer Mode (toggle at the top right).
+
+    Click Load unpacked and select the project folder.
+
+    The extension will appear in your Chrome toolbar — just activate it and you’re good to go (works in dev mode).
